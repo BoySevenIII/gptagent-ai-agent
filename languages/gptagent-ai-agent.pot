@@ -1,0 +1,340 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"X-Domain: gptagent-ai-agent\n"
+
+msgid "Chat requests"
+msgstr ""
+
+msgid "Chat request"
+msgstr ""
+
+msgid "Chat bookings"
+msgstr ""
+
+msgid "Chat booking"
+msgstr ""
+
+msgid "gptagent AI Agent"
+msgstr ""
+
+msgid "Actions of the gptagent AI agent: requests and booking requests from site visitors."
+msgstr ""
+
+msgid "Save a request from a visitor"
+msgstr ""
+
+msgid "Saves a request (lead) with the visitor name, phone or email and message, and sends it to the site administrator by email. Ask the visitor for consent before you call it."
+msgstr ""
+
+msgid "Save a booking request"
+msgstr ""
+
+msgid "Saves a booking request with the visitor name, contact, wanted date and time and a comment, and sends it to the site administrator by email. The site owner confirms the booking; tell the visitor that it is a request, not a confirmed time. Ask the visitor for consent before you call it."
+msgstr ""
+
+msgid "Saved by the gptagent AI agent from a chat on the site. Open in WordPress:"
+msgstr ""
+
+msgid "Request from %s"
+msgstr ""
+
+msgid "Name"
+msgstr ""
+
+msgid "Phone"
+msgstr ""
+
+msgid "Email"
+msgstr ""
+
+msgid "Message"
+msgstr ""
+
+msgid "Booking request from %1$s for %2$s"
+msgstr ""
+
+msgid "Date"
+msgstr ""
+
+msgid "Time"
+msgstr ""
+
+msgid "Comment"
+msgstr ""
+
+msgid "Could not connect to gptagent: %s"
+msgstr ""
+
+msgid "You can turn on at most %d actions. The list of actions is not saved."
+msgstr ""
+
+msgid "Agent actions: save the site key and the visitor verification secret. Until then gptagent does not get the list of actions."
+msgstr ""
+
+msgid "Agent actions: the list is saved here, but gptagent did not get it. %s"
+msgstr ""
+
+msgid "Needs WordPress 6.9 or later. This site has WordPress %s. Other features of the plugin work as usual."
+msgstr ""
+
+msgid "The agent can do things on your site during a chat, for example save a request from a visitor. Turn on each action separately. All actions are off by default. The agent asks the visitor for consent before it runs an action."
+msgstr ""
+
+msgid "Turned off. To let the agent run actions, turn on \"Let the agent run actions on the site\" above, choose the actions below and save the settings."
+msgstr ""
+
+msgid "Needs the site key and the visitor verification secret: gptagent uses the secret to sign the calls to your site."
+msgstr ""
+
+msgid "Last sent to gptagent: %1$s, actions turned on: %2$d."
+msgstr ""
+
+msgid "Last attempt to send the list to gptagent (%1$s) failed: %2$s"
+msgstr ""
+
+msgid "No actions are registered on this site."
+msgstr ""
+
+msgid "Source: %1$s (%2$s)"
+msgstr ""
+
+msgid "Warning: this action can change or delete data on your site. Turn it on only if you trust the agent to do it without you."
+msgstr ""
+
+msgid "Agent actions on the site"
+msgstr ""
+
+msgid "Actions"
+msgstr ""
+
+msgid "Save the site key first."
+msgstr ""
+
+msgid "Save the visitor verification secret first: gptagent uses it to check that the instructions come from your site."
+msgstr ""
+
+msgid "gptagent did not accept the signature. Check that the visitor verification secret is the current one and that the server time of the site is correct."
+msgstr ""
+
+msgid "gptagent does not know this site key. Copy it again from the gptagent console."
+msgstr ""
+
+msgid "gptagent cannot take the instructions yet."
+msgstr ""
+
+msgid "The instructions are too long: the limit is %d characters."
+msgstr ""
+
+msgid "gptagent returned an error (code %d). Try again later."
+msgstr ""
+
+msgid "%1$s Details from gptagent: %2$s"
+msgstr ""
+
+msgid "waits for a pause in edits"
+msgstr ""
+
+msgid "waits for the current A/B test to end"
+msgstr ""
+
+msgid "waits for a free check slot"
+msgstr ""
+
+msgid "the check did not start because of a platform fault; save the instructions again later"
+msgstr ""
+
+msgid "the agent has no Primary version yet"
+msgstr ""
+
+msgid "tests passed: %1$s%% of the required %2$s%%"
+msgstr ""
+
+msgid "In the queue"
+msgstr ""
+
+msgid "In the queue: %s"
+msgstr ""
+
+msgid "Being checked"
+msgstr ""
+
+msgid "Published: Primary"
+msgstr ""
+
+msgid "Published: Challenger"
+msgstr ""
+
+msgid "Published"
+msgstr ""
+
+msgid "Did not pass the check"
+msgstr ""
+
+msgid "Did not pass the check: %s"
+msgstr ""
+
+msgid "Sorry, you are not allowed to change these settings."
+msgstr ""
+
+msgid "The switch \"Send instructions for this site\" is off. Nothing is sent."
+msgstr ""
+
+msgid "The instructions are too long: the limit is %d characters. Nothing is sent."
+msgstr ""
+
+msgid "Instructions removed. gptagent removes them from the agent after the check."
+msgstr ""
+
+msgid "Instructions sent. gptagent checks them and then publishes them as a Challenger."
+msgstr ""
+
+msgid "Instructions for this site"
+msgstr ""
+
+msgid "Turned off. To write instructions for the agent, turn on \"Send instructions for this site\" above and save the settings."
+msgstr ""
+
+msgid "Instructions sent earlier stay with the agent. To remove them, turn the switch on, save an empty field, then turn the switch off."
+msgstr ""
+
+msgid "Tell the agent what is special about this site: offers, rules, what to ask visitors. gptagent adds the text to the agent as a separate block. A change does not go live at once: gptagent checks it and starts it as a Challenger in an A/B test."
+msgstr ""
+
+msgid "Instructions"
+msgstr ""
+
+msgid "Save an empty field to remove the instructions from the agent."
+msgstr ""
+
+msgid "Status"
+msgstr ""
+
+msgid "No instructions saved yet"
+msgstr ""
+
+msgid "Refresh status"
+msgstr ""
+
+msgid "Save instructions"
+msgstr ""
+
+msgid "Tell the agent which logged-in user writes (visitor verification)"
+msgstr ""
+
+msgid "Tell the agent which page the visitor is on"
+msgstr ""
+
+msgid "Send instructions for this site"
+msgstr ""
+
+msgid "Let the agent run actions on the site"
+msgstr ""
+
+msgid "As set in the gptagent console"
+msgstr ""
+
+msgid "Bottom right"
+msgstr ""
+
+msgid "Bottom left"
+msgstr ""
+
+msgid "Same as the site page"
+msgstr ""
+
+msgid "gptagent"
+msgstr ""
+
+msgid "Chat widget"
+msgstr ""
+
+msgid "Site key"
+msgstr ""
+
+msgid "Position"
+msgstr ""
+
+msgid "Language"
+msgstr ""
+
+msgid "What the agent knows about the site"
+msgstr ""
+
+msgid "Send to the agent"
+msgstr ""
+
+msgid "Visitor verification"
+msgstr ""
+
+msgid "Visitor verification secret"
+msgstr ""
+
+msgid "The visitor verification secret looks wrong: it must be at least 16 characters, without spaces. Copy it again from gptagent. The secret is not saved."
+msgstr ""
+
+msgid "The site key can contain only Latin letters, digits, \"_\" and \"-\". Copy it again from the gptagent console. The key is not saved."
+msgstr ""
+
+msgid "The widget shows the chat with your gptagent AI agent on every page of the site. Copy the site key from the gptagent console: Channels → Widget."
+msgstr ""
+
+msgid "No gptagent account yet? %s"
+msgstr ""
+
+msgid "Create one at gptagent.ai"
+msgstr ""
+
+msgid "Without a key the widget is not added to the site."
+msgstr ""
+
+msgid "Each item is a separate switch. Turn on only what you want the agent to know. New items are off until you turn them on."
+msgstr ""
+
+msgid "For logged-in WordPress users only. Needs the visitor verification secret below."
+msgstr ""
+
+msgid "The page type (product, cart, checkout, post, …); on a WooCommerce product page also the product name and SKU, and the number of items in the cart. The widget adds the page address and title itself."
+msgstr ""
+
+msgid "Your text for the agent: write it in the \"Instructions for this site\" block below. Needs the visitor verification secret."
+msgstr ""
+
+msgid "For example, save a request or a booking request from a visitor. Choose the actions in the \"Agent actions on the site\" section below. Needs the visitor verification secret."
+msgstr ""
+
+msgid "Needs WordPress 6.9 or later."
+msgstr ""
+
+msgid "Optional. With the secret, the agent knows which of your logged-in site users writes to it: the conversation is linked to the user account, and the visitor sees the same conversation on any device. Guests are not affected."
+msgstr ""
+
+msgid "Saved (hidden)"
+msgstr ""
+
+msgid "Status: the secret is set."
+msgstr ""
+
+msgid "Leave the field empty to keep it."
+msgstr ""
+
+msgid "Logged-in users are not sent to the agent: the switch \"Tell the agent which logged-in user writes\" above is off."
+msgstr ""
+
+msgid "Status: the secret is not set."
+msgstr ""
+
+msgid "The widget works for everyone as a guest chat."
+msgstr ""
+
+msgid "Where to get it: gptagent gives you the secret when visitor verification (HMAC) is turned on for your widget. It is shown only once; if you lose it, ask for a new one. The secret stays on your WordPress server: site pages get only a signature made with it."
+msgstr ""
+
+msgid "Remove the secret (stop sending logged-in users to the agent)"
+msgstr ""
+
+msgid "Language of the widget buttons and labels. The agent answers in the language of the conversation."
+msgstr ""
+
+msgid "Settings"
+msgstr ""

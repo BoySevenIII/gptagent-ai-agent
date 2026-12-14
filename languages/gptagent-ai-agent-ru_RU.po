@@ -1,0 +1,348 @@
+# Russian translation of the gptagent AI Agent plugin.
+# Source of the msgids: the PHP code. Check: python3 integrations/wordpress/i18n.py --check
+msgid ""
+msgstr ""
+"Project-Id-Version: gptagent AI Agent\n"
+"Language: ru_RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+"X-Domain: gptagent-ai-agent\n"
+
+msgid "Save the site key first."
+msgstr "Сначала сохраните ключ сайта."
+
+msgid "Save the visitor verification secret first: gptagent uses it to check that the instructions come from your site."
+msgstr "Сначала сохраните секрет проверки посетителей: по нему gptagent проверяет, что инструкции пришли с вашего сайта."
+
+msgid "Could not connect to gptagent: %s"
+msgstr "Не удалось связаться с gptagent: %s"
+
+msgid "gptagent did not accept the signature. Check that the visitor verification secret is the current one and that the server time of the site is correct."
+msgstr "gptagent не принял подпись. Проверьте, что секрет проверки посетителей актуальный и что время на сервере сайта верное."
+
+msgid "gptagent does not know this site key. Copy it again from the gptagent console."
+msgstr "gptagent не знает этот ключ сайта. Скопируйте его ещё раз из консоли gptagent."
+
+msgid "gptagent cannot take the instructions yet."
+msgstr "gptagent пока не может принять инструкции."
+
+msgid "The instructions are too long: the limit is %d characters."
+msgstr "Инструкции слишком длинные: можно не больше %d символов."
+
+msgid "gptagent returned an error (code %d). Try again later."
+msgstr "gptagent вернул ошибку (код %d). Повторите позже."
+
+msgid "%1$s Details from gptagent: %2$s"
+msgstr "%1$s Подробности от gptagent: %2$s"
+
+msgid "waits for a pause in edits"
+msgstr "ждёт паузы в правках"
+
+msgid "the agent has no Primary version yet"
+msgstr "у агента ещё нет основной версии"
+
+#, php-format
+msgid "tests passed: %1$s%% of the required %2$s%%"
+msgstr "тесты пройдены на %1$s%% при пороге %2$s%%"
+
+msgid "waits for a free check slot"
+msgstr "ждёт свободной проверки"
+
+msgid "the check did not start because of a platform fault; save the instructions again later"
+msgstr "проверка не запустилась из-за сбоя платформы; сохраните инструкции ещё раз позже"
+
+msgid "waits for the current A/B test to end"
+msgstr "ждёт окончания текущего A/B"
+
+msgid "In the queue"
+msgstr "В очереди"
+
+msgid "In the queue: %s"
+msgstr "В очереди: %s"
+
+msgid "Being checked"
+msgstr "Проверяется"
+
+msgid "Published: Primary"
+msgstr "Опубликовано: Основная"
+
+msgid "Published: Challenger"
+msgstr "Опубликовано: Претендент"
+
+msgid "Published"
+msgstr "Опубликовано"
+
+msgid "Did not pass the check"
+msgstr "Не прошла проверку"
+
+msgid "Did not pass the check: %s"
+msgstr "Не прошла проверку: %s"
+
+msgid "Sorry, you are not allowed to change these settings."
+msgstr "У вас нет прав менять эти настройки."
+
+msgid "The instructions are too long: the limit is %d characters. Nothing is sent."
+msgstr "Инструкции слишком длинные: можно не больше %d символов. Ничего не отправлено."
+
+msgid "Instructions removed. gptagent removes them from the agent after the check."
+msgstr "Инструкции удалены. gptagent уберёт их из агента после проверки."
+
+msgid "Instructions sent. gptagent checks them and then publishes them as a Challenger."
+msgstr "Инструкции отправлены. gptagent проверит их и опубликует как Претендента."
+
+msgid "Instructions for this site"
+msgstr "Инструкции для этого сайта"
+
+msgid "Tell the agent what is special about this site: offers, rules, what to ask visitors. gptagent adds the text to the agent as a separate block. A change does not go live at once: gptagent checks it and starts it as a Challenger in an A/B test."
+msgstr "Расскажите агенту, что особенного на этом сайте: предложения, правила, что спрашивать у посетителей. gptagent добавит текст в агента отдельным блоком. Правка начинает работать не сразу: gptagent проверяет её и запускает как Претендента в A/B-тесте."
+
+msgid "Instructions"
+msgstr "Инструкции"
+
+msgid "Save an empty field to remove the instructions from the agent."
+msgstr "Сохраните пустое поле, чтобы убрать инструкции из агента."
+
+msgid "Status"
+msgstr "Статус"
+
+msgid "No instructions saved yet"
+msgstr "Инструкции ещё не сохранены"
+
+msgid "Refresh status"
+msgstr "Обновить статус"
+
+msgid "Save instructions"
+msgstr "Сохранить инструкции"
+
+msgid "As set in the gptagent console"
+msgstr "Как в консоли gptagent"
+
+msgid "Bottom right"
+msgstr "Внизу справа"
+
+msgid "Bottom left"
+msgstr "Внизу слева"
+
+msgid "Same as the site page"
+msgstr "Как у страницы сайта"
+
+msgid "gptagent AI Agent"
+msgstr "gptagent AI-агент"
+
+msgid "gptagent"
+msgstr "gptagent"
+
+msgid "Chat widget"
+msgstr "Виджет чата"
+
+msgid "Site key"
+msgstr "Ключ сайта"
+
+msgid "Position"
+msgstr "Положение"
+
+msgid "Language"
+msgstr "Язык"
+
+msgid "Visitor verification"
+msgstr "Проверка посетителей"
+
+msgid "Visitor verification secret"
+msgstr "Секрет проверки посетителей"
+
+msgid "The visitor verification secret looks wrong: it must be at least 16 characters, without spaces. Copy it again from gptagent. The secret is not saved."
+msgstr "Секрет проверки посетителей выглядит неверно: нужно не меньше 16 символов, без пробелов. Скопируйте его ещё раз из gptagent. Секрет не сохранён."
+
+msgid "The site key can contain only Latin letters, digits, \"_\" and \"-\". Copy it again from the gptagent console. The key is not saved."
+msgstr "В ключе сайта могут быть только латинские буквы, цифры, «_» и «-». Скопируйте его ещё раз из консоли gptagent. Ключ не сохранён."
+
+msgid "The widget shows the chat with your gptagent AI agent on every page of the site. Copy the site key from the gptagent console: Channels → Widget."
+msgstr "Виджет показывает чат с вашим AI-агентом gptagent на каждой странице сайта. Скопируйте ключ сайта из консоли gptagent: Каналы → Виджет."
+
+msgid "No gptagent account yet? %s"
+msgstr "Ещё нет аккаунта gptagent? %s"
+
+msgid "Create one at gptagent.ai"
+msgstr "Создайте его на gptagent.ai"
+
+msgid "Without a key the widget is not added to the site."
+msgstr "Без ключа виджет не добавляется на сайт."
+
+msgid "Optional. With the secret, the agent knows which of your logged-in site users writes to it: the conversation is linked to the user account, and the visitor sees the same conversation on any device. Guests are not affected."
+msgstr "Необязательно. С секретом агент знает, кто из вошедших пользователей сайта ему пишет: диалог привязан к аккаунту, и посетитель видит тот же диалог на любом устройстве. Гостей это не касается."
+
+msgid "Saved (hidden)"
+msgstr "Сохранён (скрыт)"
+
+msgid "Status: the secret is set."
+msgstr "Статус: секрет задан."
+
+msgid "Leave the field empty to keep it."
+msgstr "Оставьте поле пустым, чтобы его сохранить."
+
+msgid "Status: the secret is not set."
+msgstr "Статус: секрет не задан."
+
+msgid "The widget works for everyone as a guest chat."
+msgstr "Виджет работает для всех как гостевой чат."
+
+msgid "Where to get it: gptagent gives you the secret when visitor verification (HMAC) is turned on for your widget. It is shown only once; if you lose it, ask for a new one. The secret stays on your WordPress server: site pages get only a signature made with it."
+msgstr "Где взять: gptagent выдаёт секрет, когда для виджета включают проверку посетителей (HMAC). Секрет показывают один раз; потеряли — запросите новый. Секрет остаётся на вашем сервере WordPress: страницы сайта получают только подпись, сделанную с ним."
+
+msgid "Remove the secret (stop sending logged-in users to the agent)"
+msgstr "Удалить секрет (не передавать агенту вошедших пользователей)"
+
+msgid "Language of the widget buttons and labels. The agent answers in the language of the conversation."
+msgstr "Язык кнопок и надписей виджета. Агент отвечает на языке диалога."
+
+msgid "Settings"
+msgstr "Настройки"
+
+msgid "What the agent knows about the site"
+msgstr "Что агент знает о сайте"
+
+msgid "Send to the agent"
+msgstr "Передавать агенту"
+
+msgid "Each item is a separate switch. Turn on only what you want the agent to know. New items are off until you turn them on."
+msgstr "Каждый пункт — отдельный флажок. Включите только то, что агенту нужно знать. Новые пункты выключены, пока вы их не включите."
+
+msgid "Tell the agent which logged-in user writes (visitor verification)"
+msgstr "Сообщать агенту, кто из вошедших пользователей пишет (проверка посетителей)"
+
+msgid "Tell the agent which page the visitor is on"
+msgstr "Сообщать агенту, на какой странице посетитель"
+
+msgid "Send instructions for this site"
+msgstr "Передавать инструкции для этого сайта"
+
+msgid "For logged-in WordPress users only. Needs the visitor verification secret below."
+msgstr "Только для вошедших пользователей WordPress. Нужен секрет проверки посетителей ниже."
+
+msgid "The page type (product, cart, checkout, post, …); on a WooCommerce product page also the product name and SKU, and the number of items in the cart. The widget adds the page address and title itself."
+msgstr "Тип страницы (товар, корзина, оформление заказа, запись, …); на странице товара WooCommerce — ещё название и артикул товара и число позиций в корзине. Адрес и заголовок страницы виджет добавляет сам."
+
+msgid "Your text for the agent: write it in the \"Instructions for this site\" block below. Needs the visitor verification secret."
+msgstr "Ваш текст для агента: напишите его в блоке «Инструкции для этого сайта» ниже. Нужен секрет проверки посетителей."
+
+msgid "Logged-in users are not sent to the agent: the switch \"Tell the agent which logged-in user writes\" above is off."
+msgstr "Вошедшие пользователи агенту не передаются: флажок «Сообщать агенту, кто из вошедших пользователей пишет» выше выключен."
+
+msgid "The switch \"Send instructions for this site\" is off. Nothing is sent."
+msgstr "Флажок «Передавать инструкции для этого сайта» выключен. Ничего не отправлено."
+
+msgid "Turned off. To write instructions for the agent, turn on \"Send instructions for this site\" above and save the settings."
+msgstr "Выключено. Чтобы написать инструкции для агента, включите выше «Передавать инструкции для этого сайта» и сохраните настройки."
+
+msgid "Instructions sent earlier stay with the agent. To remove them, turn the switch on, save an empty field, then turn the switch off."
+msgstr "Отправленные раньше инструкции остаются у агента. Чтобы убрать их, включите флажок, сохраните пустое поле, затем выключите флажок."
+
+msgid "Chat requests"
+msgstr "Заявки из чата"
+
+msgid "Chat request"
+msgstr "Заявка из чата"
+
+msgid "Chat bookings"
+msgstr "Записи из чата"
+
+msgid "Chat booking"
+msgstr "Запись из чата"
+
+msgid "Actions of the gptagent AI agent: requests and booking requests from site visitors."
+msgstr "Действия AI-агента gptagent: заявки и заявки на запись от посетителей сайта."
+
+msgid "Save a request from a visitor"
+msgstr "Сохранить заявку посетителя"
+
+msgid "Saves a request (lead) with the visitor name, phone or email and message, and sends it to the site administrator by email. Ask the visitor for consent before you call it."
+msgstr "Сохраняет заявку с именем посетителя, телефоном или email и сообщением и отправляет её администратору сайта на почту. Перед вызовом спросите согласие посетителя."
+
+msgid "Save a booking request"
+msgstr "Сохранить заявку на запись"
+
+msgid "Saves a booking request with the visitor name, contact, wanted date and time and a comment, and sends it to the site administrator by email. The site owner confirms the booking; tell the visitor that it is a request, not a confirmed time. Ask the visitor for consent before you call it."
+msgstr "Сохраняет заявку на запись с именем посетителя, контактом, желаемыми датой и временем и комментарием и отправляет её администратору сайта на почту. Запись подтверждает владелец сайта: скажите посетителю, что это заявка, а не подтверждённое время. Перед вызовом спросите согласие посетителя."
+
+msgid "Saved by the gptagent AI agent from a chat on the site. Open in WordPress:"
+msgstr "Сохранено AI-агентом gptagent из чата на сайте. Открыть в WordPress:"
+
+msgid "Request from %s"
+msgstr "Заявка: %s"
+
+msgid "Name"
+msgstr "Имя"
+
+msgid "Phone"
+msgstr "Телефон"
+
+msgid "Email"
+msgstr "Email"
+
+msgid "Message"
+msgstr "Сообщение"
+
+msgid "Booking request from %1$s for %2$s"
+msgstr "Заявка на запись: %1$s, на %2$s"
+
+msgid "Date"
+msgstr "Дата"
+
+msgid "Time"
+msgstr "Время"
+
+msgid "Comment"
+msgstr "Комментарий"
+
+msgid "You can turn on at most %d actions. The list of actions is not saved."
+msgstr "Можно включить не больше %d действий. Список действий не сохранён."
+
+msgid "Agent actions: save the site key and the visitor verification secret. Until then gptagent does not get the list of actions."
+msgstr "Действия агента: сохраните ключ сайта и секрет проверки посетителей. До этого gptagent не получит список действий."
+
+msgid "Agent actions: the list is saved here, but gptagent did not get it. %s"
+msgstr "Действия агента: список сохранён здесь, но gptagent его не получил. %s"
+
+msgid "Needs WordPress 6.9 or later. This site has WordPress %s. Other features of the plugin work as usual."
+msgstr "Нужен WordPress 6.9 или новее. На этом сайте WordPress %s. Остальные возможности плагина работают как обычно."
+
+msgid "The agent can do things on your site during a chat, for example save a request from a visitor. Turn on each action separately. All actions are off by default. The agent asks the visitor for consent before it runs an action."
+msgstr "Во время разговора агент может выполнить действие на вашем сайте, например сохранить заявку посетителя. Каждое действие включается отдельно. По умолчанию все действия выключены. Перед действием агент спрашивает согласие посетителя."
+
+msgid "Turned off. To let the agent run actions, turn on \"Let the agent run actions on the site\" above, choose the actions below and save the settings."
+msgstr "Выключено. Чтобы агент мог выполнять действия, включите выше «Разрешить агенту действия на сайте», отметьте действия ниже и сохраните настройки."
+
+msgid "Needs the site key and the visitor verification secret: gptagent uses the secret to sign the calls to your site."
+msgstr "Нужны ключ сайта и секрет проверки посетителей: этим секретом gptagent подписывает обращения к вашему сайту."
+
+msgid "Last sent to gptagent: %1$s, actions turned on: %2$d."
+msgstr "Последняя отправка в gptagent: %1$s, включено действий: %2$d."
+
+msgid "Last attempt to send the list to gptagent (%1$s) failed: %2$s"
+msgstr "Последняя отправка списка в gptagent (%1$s) не удалась: %2$s"
+
+msgid "No actions are registered on this site."
+msgstr "На этом сайте нет зарегистрированных действий."
+
+msgid "Source: %1$s (%2$s)"
+msgstr "Источник: %1$s (%2$s)"
+
+msgid "Warning: this action can change or delete data on your site. Turn it on only if you trust the agent to do it without you."
+msgstr "Внимание: это действие может изменить или удалить данные на сайте. Включайте его, только если доверяете агенту делать это без вас."
+
+msgid "Agent actions on the site"
+msgstr "Действия агента на сайте"
+
+msgid "Actions"
+msgstr "Действия"
+
+msgid "Let the agent run actions on the site"
+msgstr "Разрешить агенту действия на сайте"
+
+msgid "For example, save a request or a booking request from a visitor. Choose the actions in the \"Agent actions on the site\" section below. Needs the visitor verification secret."
+msgstr "Например, сохранить заявку или заявку на запись от посетителя. Действия выберите ниже, в разделе «Действия агента на сайте». Нужен секрет проверки посетителей."
+
+msgid "Needs WordPress 6.9 or later."
+msgstr "Нужен WordPress 6.9 или новее."
